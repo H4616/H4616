@@ -1,59 +1,94 @@
-# Ahmad Hanif Habib Annafi
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:060913,50:0F172A,100:131C35&height=220&section=header&text=Ahmad%20Hanif%20Habib%20Annafi&fontSize=42&fontColor=22D3EE&fontAlignY=38&desc=AI%20/%20ML%20Engineer%20%E2%80%A2%20Software%20Developer%20(Node.js%20%C2%B7%20React)&descSize=18&descAlignY=60&descColor=CBD5E1&animation=fadeIn" width="100%" alt="Ahmad Hanif Habib Annafi Header" />
 
-**AI / ML Engineer & Software Developer (`Node.js` · `React` · `TypeScript` · `Next.js`)**  
-Open to new opportunities *(Completing Kemenaker YIA Internship in Feb 2027)* · **Work Mode:** Onsite · Hybrid · Remote
+  <p>
+    <a href="https://ahmadhanifhabibannafi.vercel.app">
+      <img src="https://img.shields.io/badge/Live_Portfolio-060913?style=for-the-badge&logo=vercel&logoColor=22D3EE" alt="Live Portfolio" />
+    </a>
+    <a href="https://www.linkedin.com/in/habib-annafi">
+      <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=22D3EE" alt="LinkedIn" />
+    </a>
+    <a href="https://wa.me/6282137757978">
+      <img src="https://img.shields.io/badge/WhatsApp-0F172A?style=for-the-badge&logo=whatsapp&logoColor=10B981" alt="WhatsApp" />
+    </a>
+    <a href="mailto:habibannafi40@gmail.com">
+      <img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=6366F1" alt="Email" />
+    </a>
+  </p>
+</div>
 
-[![3D Portfolio](https://img.shields.io/badge/Live_3D_Portfolio-Vercel-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://ahmadhanifhabibannafi.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-habib--annafi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/habib-annafi)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-+62_821--3775--7978-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/6282137757978)
-[![Email](https://img.shields.io/badge/Email-habibannafi40@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:habibannafi40@gmail.com)
+> [!NOTE]
+> **AI / ML Engineer & Software Developer (`Node.js` · `React`)** — Informatics Graduate (`S.Kom`, GPA `3.6`, UPN "Veteran" Yogyakarta). **Open to new opportunities** (`Onsite · Hybrid · Remote`). Currently serving as a **Software Developer Intern (Kemenaker Internship)** at **InJourney Airports – Yogyakarta International Airport (YIA)** (`August 2026 – February 2027`).
 
 ---
 
-## Featured Enterprise Projects — InJourney Airports (YIA)
-**Software Developer Intern (Kemenaker Internship)** · *August 2026 – Present (Ends February 2027)* · Kulon Progo, D.I. Yogyakarta
+## Enterprise Engineering — InJourney Airports (YIA)
 
-| Project | Repo (`Private Enterprise`) | Status | Role & Technical Scope | Live Portal |
+| Project | Internal Repo | Stack & Role | Status / Access | Live Portal |
 | :--- | :--- | :--- | :--- | :--- |
-| **Nawasena** *(AVSEC Ecosystem)* | `YIA-TI/SkyGuard` | **On Develop** | **Backend Engineer & DevOps** — 3-app unified Aviation Security suite (*Portal SSO*, *APRS Perimeter*, *e-Logbook & Walking Patrol*). Built with Next.js 16, TypeScript, PostgreSQL (`avsec_db`), Drizzle ORM, Better Auth (`scrypt` + `timingSafeEqual`), multi-stage Docker (`Node 22/24 Alpine`), GitHub Actions CI/CD to GHCR, PostgreSQL dump backups, and Internal Root CA TLS. | [nawasena.yia.co.id](https://nawasena.yia.co.id) |
-| **SAFIRE** *(ARFF YIA)* | `YIA-TI/SkyAPAR` | **Live Production** | **Software Developer** — Airport Rescue & Fire Fighting equipment inspection, scheduling, and geolocation monitoring system. Built Node.js & MySQL RESTful APIs, interactive React staff/admin dashboards, Linux + Nginx + PM2 runtime, and automated Git/GitHub deployment. | [safire.yia.co.id](https://safire.yia.co.id) |
-| **YIA Care** *(Customer Complaint Portal)* | `YIA-TI/SkyCare` | **Live Production** | **Software Developer** — Passenger complaint and aspiration portal built with React + Vite SPA and `yia_complaints` MySQL schema (ticket sequencing, attachments, status histories, and admin console). | [care.yia.co.id](https://care.yia.co.id) |
+| **Nawasena** *(AVSEC Ecosystem)* | `YIA-TI/SkyGuard` | **Backend Engineer & DevOps** · Next.js 16, TypeScript, PostgreSQL (`avsec_db`), Drizzle ORM, Better Auth, Docker CI/CD, Internal Root CA TLS | `On Develop` · *Private / Internal Enterprise* | [nawasena.yia.co.id](https://nawasena.yia.co.id) |
+| **SAFIRE** *(ARFF Inspection)* | `YIA-TI/SkyAPAR` | **Software Developer Intern** · Node.js, Express, MySQL, React, Geolocation, Linux/Nginx/PM2 | `Live Production` · *Private / Internal Enterprise* | [safire.yia.co.id](https://safire.yia.co.id) |
+| **YIA Care** *(Passenger Complaints)* | `YIA-TI/SkyCare` | **Software Developer Intern** · React, Vite, MySQL (`yia_complaints`), Structured Triage | `Live Production` · *Private / Internal Enterprise* | [care.yia.co.id](https://care.yia.co.id) |
+
+> [!TIP]
+> Explore full project architecture breakdowns and interactive system showcases at **[ahmadhanifhabibannafi.vercel.app](https://ahmadhanifhabibannafi.vercel.app)** (`EN | ID` bilingual support).
 
 ---
 
-## Undergraduate Thesis — Computer Vision & Deep Learning
-**"Pothole Detection Using YOLO with Vision Transformer (ViT) Verification Using Synthetic Data Generated by StyleGAN3-ADA"**  
-*Universitas Pembangunan Nasional "Veteran" Yogyakarta* (`2021 – 2026` · B.Sc. Informatics `S.Kom` · GPA `3.6`)
+## Undergraduate Thesis Research — Computer Vision
 
-Designed a two-stage **YOLOv8m + Vision Transformer (ViT)** weighted score fusion pipeline with **StyleGAN3-ADA** synthetic data augmentation and grid-search hyperparameter optimization (`α`, `τ_f`, `IoU NMS`). On mixed real + synthetic evaluation data, the approach delivered consistent gains:
-- **YOLOv8m `mAP@0.5`:** **+27.4%** | **`mAP@0.5–0.95`:** **+55.0%**
-- **ViT Patch Verification Accuracy:** **+8.49%** | **F1-Score:** **+8.19%**
-- **YOLOv8m–ViT Fusion `mAP@0.5`:** **+39.9%**
+**Title:** *Pothole Detection Using YOLO with Vision Transformer (ViT) Verification Using Synthetic Data Generated by StyleGAN3-ADA*
+
+- **Pipeline:** **StyleGAN3-ADA** (synthetic minority-class augmentation) → **YOLOv8m** (real-time spatial localization) → **ViT Weighted Score Fusion** (patch verification tuned via grid search over `α`, `τ_f`, and `IoU NMS`).
+- **Verified Relative Performance Gains (Real + Synthetic Mixed Dataset):**
+  - **YOLOv8m `mAP@0.5`:** `+27.4%` · **`mAP@0.5–0.95`:** `+55.0%`
+  - **ViT Verification Accuracy:** `+8.49%` · **F1-Score:** `+8.19%`
+  - **YOLOv8m–ViT Fusion `mAP@0.5`:** `+39.9%`
 
 ---
 
 ## Core Technical Stack
 
-- **AI / ML Engineer:** `Computer Vision`, `Machine Learning`, `YOLOv8m`, `Vision Transformer (ViT)`, `StyleGAN3-ADA`, `Weighted Score Fusion`, `Python`
-- **Software Developer:** `TypeScript`, `Next.js 16`, `PostgreSQL`, `MySQL`, `Drizzle ORM`, `Docker`, `GitHub Actions`, `RESTful APIs`, `Linux`, `Nginx`, `PM2`
-- **Core Frameworks:** **Node.js** (`Express.js`, `Better Auth`, DB & Linux Service Ops) · **React** (`Vite SPA`, `Next.js 16`, `Tailwind CSS`, `Three.js / R3F`)
+- **AI / ML & Computer Vision:**
+  <br />
+  <img src="https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=22D3EE" alt="Python" />
+  <img src="https://img.shields.io/badge/YOLOv8m-0F172A?style=for-the-badge&logoColor=22D3EE" alt="YOLOv8m" />
+  <img src="https://img.shields.io/badge/Vision_Transformer_(ViT)-0F172A?style=for-the-badge&logoColor=6366F1" alt="Vision Transformer" />
+  <img src="https://img.shields.io/badge/StyleGAN3--ADA-0F172A?style=for-the-badge&logoColor=10B981" alt="StyleGAN3-ADA" />
+  <img src="https://img.shields.io/badge/Weighted_Score_Fusion-0F172A?style=for-the-badge&logoColor=F59E0B" alt="Weighted Score Fusion" />
+
+- **Software Development (`Node.js` & `React`):**
+  <br />
+  <img src="https://img.shields.io/badge/Node.js-0F172A?style=for-the-badge&logo=nodedotjs&logoColor=10B981" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express.js-0F172A?style=for-the-badge&logo=express&logoColor=F8FAFC" alt="Express.js" />
+  <img src="https://img.shields.io/badge/React-0F172A?style=for-the-badge&logo=react&logoColor=22D3EE" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js_16-0F172A?style=for-the-badge&logo=nextdotjs&logoColor=F8FAFC" alt="Next.js 16" />
+  <img src="https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=22D3EE" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=22D3EE" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Three.js_%2F_R3F-0F172A?style=for-the-badge&logo=threedotjs&logoColor=F8FAFC" alt="Three.js / R3F" />
+
+- **Databases & DevOps Infrastructure:**
+  <br />
+  <img src="https://img.shields.io/badge/PostgreSQL-0F172A?style=for-the-badge&logo=postgresql&logoColor=6366F1" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-0F172A?style=for-the-badge&logo=mysql&logoColor=22D3EE" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Drizzle_ORM-0F172A?style=for-the-badge&logoColor=10B981" alt="Drizzle ORM" />
+  <img src="https://img.shields.io/badge/Docker-0F172A?style=for-the-badge&logo=docker&logoColor=22D3EE" alt="Docker" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-0F172A?style=for-the-badge&logo=githubactions&logoColor=22D3EE" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Nginx-0F172A?style=for-the-badge&logo=nginx&logoColor=10B981" alt="Nginx" />
+  <img src="https://img.shields.io/badge/PM2-0F172A?style=for-the-badge&logo=pm2&logoColor=6366F1" alt="PM2" />
+  <img src="https://img.shields.io/badge/Linux-0F172A?style=for-the-badge&logo=linux&logoColor=F59E0B" alt="Linux" />
 
 ---
 
 ## Experience & Education
 
-### Additional Experience & Leadership
-- **Community Service Program Duwet Village 2** — *IoT & Web Developer* (`Dec 2024 – Jan 2025`): Led multidisciplinary team, built & deployed the village website, and integrated an IoT water pH monitoring system for catfish farming groups with real-time Telegram alerts.
-- **Bangkit Academy 2024 Batch 2 (Google, GoTo, Traveloka)** — *Cloud Computing Cohort* (`Sep 2024 – Jan 2025`): Built cloud-native GCP backend APIs & CI/CD pipelines for the **TELABATIK** capstone connecting mobile and ML services.
-- **Bangkit Academy 2023 Batch 2** — *Mobile Development Cohort* (`Aug 2023 – Jan 2024`): Designed Figma prototypes and built the **EMPAQ** Kotlin Android app consuming RESTful APIs.
-- **National Gateball Championship DIY** — *Teaching Assistant (Data Operations & Validation)* (`Nov 2022`): Coordinated tournament data-entry personnel and validated match score integrity.
-- **Organizations:** **Linux Study Group (KSL)** — *Public Relations Officer* (`Jun 2023 – May 2024`) · **Robotics Study Group (RUVY)** — *Wheel Robot Division Member* (`Jul 2023 – May 2024`).
+- **InJourney Airports – Yogyakarta International Airport (YIA)** — *Software Developer Intern (Kemenaker Internship)* (`Aug 2026 – Feb 2027`): Delivered **SAFIRE**, **YIA Care**, and **Nawasena** backend & DevOps infrastructure.
+- **Community Service Program (KKN) Duwet Village 2** — *IoT & Web Developer* (`Dec 2024 – Jan 2025`): Built village web platform and real-time catfish water pH IoT monitoring with Telegram alerts.
+- **Bangkit Academy 2024 Batch 2 (Cloud Computing)** — *TELABATIK* (`Sep 2024 – Jan 2025`): GCP cloud-native REST APIs & CI/CD pipelines.
+- **Bangkit Academy 2023 Batch 2 (Mobile Development)** — *EMPAQ* (`Aug 2023 – Jan 2024`): Kotlin Android application with REST API integration.
+- **National Gateball Championship – DIY** — *Teaching Assistant (Asisten Dosen) | UPN "Veteran" Yogyakarta* (`Nov 2022`).
+- **Education & Organizations:** B.Sc. Informatics (`S.Kom`, GPA `3.6`, `2021 – 2026`) at **UPN "Veteran" Yogyakarta**; **SMA Negeri 1 Pengasih** (`2018 – 2021`, Avg `80.33`); **Linux Study Group (KSL)** & **Robotics Study Group (RUVY)**.
 
-### Education
-- **Universitas Pembangunan Nasional "Veteran" Yogyakarta** (`2021 – 2026`) — Bachelor's Degree in Informatics (`S.Kom`, GPA `3.6`)
-- **SMA Negeri 1 Pengasih** (`2018 – 2021`) — Mathematics and Natural Sciences (`Average Score: 80.33`)
-
----
-
-- **Portfolio Website:** [ahmadhanifhabibannafi.vercel.app](https://ahmadhanifhabibannafi.vercel.app) · [Source Repository](https://github.com/H4616/porto_AhmadHanifHabibAnnafi)
-- **Email:** [habibannafi40@gmail.com](mailto:habibannafi40@gmail.com) · **Phone / WA:** [+62 821-3775-7978](https://wa.me/6282137757978)
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:131C35,50:0F172A,100:060913&height=110&section=footer" width="100%" alt="Footer Wave" />
+</div>
